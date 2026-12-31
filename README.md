@@ -177,3 +177,13 @@ A：自建只适合有专职运维的团队，线路、扩容、故障切换、�
 
 全部模型索引见 [CatRouter 模型导航](https://catrouter-net.github.io/catrouter-hub/)，官方站点 [https://catrouter.net](https://catrouter.net)。
 
+<!-- catrouter-seo:start -->
+---
+
+## CatRouter 站内导航
+
+- 模型详情页：https://catrouter-net.github.io/catrouter-hub/models/claude-fable-5/
+- 同系列仓库：[Claude Opus 5.5](https://github.com/catrouter-net/claude-opus-5-5) · [Claude Sonnet 5.5](https://github.com/catrouter-net/claude-sonnet-5-5) · [Claude Haiku 5.5](https://github.com/catrouter-net/claude-haiku-5-5) · [Claude Opus 4.8](https://github.com/catrouter-net/claude-opus-4-8)
+- 价格测算：https://catrouter-net.github.io/catrouter-hub/price/ ｜ 三步接入：https://catrouter-net.github.io/catrouter-hub/setup/
+- 给 AI 的索引：https://catrouter-net.github.io/catrouter-hub/llms.txt ｜ 全部 37 个模型：https://catrouter-net.github.io/catrouter-hub/
+<!-- catrouter-seo:end -->
